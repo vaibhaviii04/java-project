@@ -1,0 +1,5 @@
+admin,admin123,ADMIN
+faculty,123,FACULTY
+teacher1,pass1,FACULTY
+teacher2,pass2,FACULTY
+sonmathi,pass1234,FACULTY
